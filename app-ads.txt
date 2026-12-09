@@ -163,3 +163,4 @@ xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
 ignitemediatech.com, pub_11115, RESELLER
+google.com, pub-8565957688005734, DIRECT, f08c47fec0942fa0
